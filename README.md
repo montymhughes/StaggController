@@ -34,6 +34,15 @@ once or daily repeat.
 Stepper for chime volume, slider for temperature, pickers for on/off settings,
 raw command input with timestamped output log.
 
+## Installation
+
+**Option A — Download (easiest)**
+1. Download `StaggController-v1.0.0.zip` from [Releases](https://github.com/montymhughes/StaggController/releases)
+2. Unzip and move `StaggController.app` to `/Applications`
+3. Right-click → Open the first time (to bypass Gatekeeper on unsigned builds)
+
+**Option B — Build from source**
+
 ## Setup
 
 1. Clone or download
